@@ -551,7 +551,6 @@
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
 
     <script type="text/javascript">
-      // 1. Tanggal dan Jam
       function tampilWaktu() {
         const waktu = new Date();
         const bulan = waktu.getMonth() + 1;
@@ -568,7 +567,6 @@
       setInterval(tampilWaktu, 1000);
       tampilWaktu();
 
-      // 2. Scroll to Top
       const scrollTopBtn = document.getElementById("scrollTopBtn");
 
       window.addEventListener("scroll", function () {
@@ -586,7 +584,6 @@
         });
       });
 
-      // 3. Theme Switcher (Dark & Light)
       const darkBtn = document.getElementById("darkBtn");
       const lightBtn = document.getElementById("lightBtn");
       const greenSections = document.querySelectorAll(".bg-nature");
