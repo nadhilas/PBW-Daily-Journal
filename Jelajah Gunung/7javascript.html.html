@@ -34,7 +34,9 @@
       body {
         font-family: "Poppins", sans-serif;
         color: #333;
-        transition: background-color 0.3s, color 0.3s;
+        transition:
+          background-color 0.3s,
+          color 0.3s;
       }
 
       .navbar-nav .nav-link {
@@ -66,18 +68,36 @@
 
       .card {
         box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
-        transition: transform 0.3s, background-color 0.3s, color 0.3s;
+        transition:
+          transform 0.3s,
+          background-color 0.3s,
+          color 0.3s;
       }
 
       .card:hover {
         transform: translateY(-5px);
       }
 
-      .card-header.bg-senin { background-color: #4CAF50; color: white; }
-      .card-header.bg-selasa { background-color: #8BC34A; color: white; }
-      .card-header.bg-rabu { background-color: #CDDC39; color: white; }
-      .card-header.bg-kamis { background-color: #FFC107; color: white; }
-      .card-header.bg-jumat { background-color: #fce324; color: white; }
+      .card-header.bg-senin {
+        background-color: #4caf50;
+        color: white;
+      }
+      .card-header.bg-selasa {
+        background-color: #8bc34a;
+        color: white;
+      }
+      .card-header.bg-rabu {
+        background-color: #cddc39;
+        color: white;
+      }
+      .card-header.bg-kamis {
+        background-color: #ffc107;
+        color: white;
+      }
+      .card-header.bg-jumat {
+        background-color: #fce324;
+        color: white;
+      }
 
       .gallery-img {
         height: 500px;
@@ -146,11 +166,15 @@
     </style>
   </head>
   <body>
-    <nav class="navbar navbar-expand-lg navbar-light bg-white py-3 sticky-top shadow-sm">
+    <nav
+      class="navbar navbar-expand-lg navbar-light bg-white py-3 sticky-top shadow-sm"
+    >
       <div class="container">
         <a class="navbar-brand fw-bold" href="#">Jelajah Gunung</a>
 
-        <div class="d-flex align-items-center order-lg-last ms-auto ms-lg-3 me-2 me-lg-0">
+        <div
+          class="d-flex align-items-center order-lg-last ms-auto ms-lg-3 me-2 me-lg-0"
+        >
           <button id="darkBtn" class="btn btn-dark me-1" title="Dark Mode">
             <i class="fa-solid fa-moon"></i>
           </button>
@@ -358,7 +382,11 @@
               <div class="card-header bg-senin fw-bold">Senin</div>
               <div class="card-body">
                 <p class="mb-1"><strong>09:30 - 12:00</strong></p>
-                <p class="mb-0">Rekayasa Perangkat Lunak<br><small class="text-muted">Ruang H.4.10</small></p>
+                <p class="mb-0">
+                  Rekayasa Perangkat Lunak<br /><small class="text-muted"
+                    >Ruang H.4.10</small
+                  >
+                </p>
               </div>
             </div>
           </div>
@@ -367,11 +395,23 @@
               <div class="card-header bg-selasa fw-bold">Selasa</div>
               <div class="card-body">
                 <p class="mb-1"><strong>07:00 - 08:40</strong></p>
-                <p class="mb-3">Technopreneurship<br><small class="text-muted">Ruang H.5.2</small></p>
+                <p class="mb-3">
+                  Technopreneurship<br /><small class="text-muted"
+                    >Ruang H.5.2</small
+                  >
+                </p>
                 <p class="mb-1"><strong>08:40 - 10:20</strong></p>
-                <p class="mb-3">Pendidikan Kewarganegaraan<br><small class="text-muted">Kulino</small></p>
+                <p class="mb-3">
+                  Pendidikan Kewarganegaraan<br /><small class="text-muted"
+                    >Kulino</small
+                  >
+                </p>
                 <p class="mb-1"><strong>12:30 - 15:00</strong></p>
-                <p class="mb-0">Logika Informatika<br><small class="text-muted">Ruang H.3.1</small></p>
+                <p class="mb-0">
+                  Logika Informatika<br /><small class="text-muted"
+                    >Ruang H.3.1</small
+                  >
+                </p>
               </div>
             </div>
           </div>
@@ -380,9 +420,17 @@
               <div class="card-header bg-rabu fw-bold">Rabu</div>
               <div class="card-body">
                 <p class="mb-1"><strong>09:30 - 12:00</strong></p>
-                <p class="mb-3">Sistem Operasi<br><small class="text-muted">Ruang H.4.1</small></p>
+                <p class="mb-3">
+                  Sistem Operasi<br /><small class="text-muted"
+                    >Ruang H.4.1</small
+                  >
+                </p>
                 <p class="mb-1"><strong>14:10 - 15:50</strong></p>
-                <p class="mb-0">Pemrograman Berbasis web<br><small class="text-muted">Ruang D.2.K</small></p>
+                <p class="mb-0">
+                  Pemrograman Berbasis web<br /><small class="text-muted"
+                    >Ruang D.2.K</small
+                  >
+                </p>
               </div>
             </div>
           </div>
@@ -391,9 +439,15 @@
               <div class="card-header bg-kamis fw-bold">Kamis</div>
               <div class="card-body">
                 <p class="mb-1"><strong>07:00 - 08:40</strong></p>
-                <p class="mb-3">Basis Data<br><small class="text-muted">Ruang H.5.2</small></p>
+                <p class="mb-3">
+                  Basis Data<br /><small class="text-muted">Ruang H.5.2</small>
+                </p>
                 <p class="mb-1"><strong>09:30 - 12:00</strong></p>
-                <p class="mb-0">Probabilitas dan Statistik<br><small class="text-muted">Ruang H.4.2</small></p>
+                <p class="mb-0">
+                  Probabilitas dan Statistik<br /><small class="text-muted"
+                    >Ruang H.4.2</small
+                  >
+                </p>
               </div>
             </div>
           </div>
@@ -402,7 +456,9 @@
               <div class="card-header bg-jumat fw-bold">Jumat</div>
               <div class="card-body">
                 <p class="mb-1"><strong>10:20 - 12:00</strong></p>
-                <p class="mb-0">Basis Data<br><small class="text-muted">Ruang D.3.M</small></p>
+                <p class="mb-0">
+                  Basis Data<br /><small class="text-muted">Ruang D.3.M</small>
+                </p>
               </div>
             </div>
           </div>
@@ -415,17 +471,33 @@
         <h2 class="text-center section-title mt-0">Profil Mahasiswa</h2>
         <div class="row align-items-center justify-content-center mt-4">
           <div class="col-md-4 text-center mb-4 mb-md-0">
-            <img src="pp.jpeg" alt="Foto Profil" class="img-fluid rounded-circle shadow" style="width: 250px; height: 250px; object-fit: cover; border: 5px solid white;">
+            <img
+              src="pp.jpeg"
+              alt="Foto Profil"
+              class="img-fluid rounded-circle shadow"
+              style="
+                width: 250px;
+                height: 250px;
+                object-fit: cover;
+                border: 5px solid white;
+              "
+            />
           </div>
           <div class="col-md-7">
             <div class="card border-0 shadow-sm">
               <div class="card-body p-4">
-                <h4 class="text-center fw-bold mb-4">Nadhila Septyasa Putri Rahmawati</h4>
+                <h4 class="text-center fw-bold mb-4">
+                  Nadhila Septyasa Putri Rahmawati
+                </h4>
                 <div class="table-responsive">
-                  <table class="table table-borderless align-middle mb-0 text-center">
+                  <table
+                    class="table table-borderless align-middle mb-0 text-center"
+                  >
                     <tbody>
                       <tr>
-                        <th scope="row" class="text-end" style="width: 40%;">NIM</th>
+                        <th scope="row" class="text-end" style="width: 40%">
+                          NIM
+                        </th>
                         <td class="text-start">A11.2025.16454</td>
                       </tr>
                       <tr>
@@ -465,7 +537,11 @@
       </div>
     </footer>
 
-    <button id="scrollTopBtn" class="btn btn-danger rounded-circle" title="Kembali ke atas">
+    <button
+      id="scrollTopBtn"
+      class="btn btn-danger rounded-circle"
+      title="Kembali ke atas"
+    >
       <i class="fa-solid fa-arrow-up"></i>
     </button>
 
@@ -479,7 +555,11 @@
         document.getElementById("tanggal").innerHTML =
           waktu.getDate() + "/" + bulan + "/" + waktu.getFullYear();
         document.getElementById("jam").innerHTML =
-          waktu.getHours() + ":" + waktu.getMinutes() + ":" + waktu.getSeconds();
+          waktu.getHours() +
+          ":" +
+          waktu.getMinutes() +
+          ":" +
+          waktu.getSeconds();
       }
       setInterval(tampilWaktu, 1000);
       tampilWaktu();

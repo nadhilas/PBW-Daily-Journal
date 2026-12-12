@@ -135,7 +135,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
               </form>
 
               <div class="text-center mt-3">
-                <a href="index.html" class="text-decoration-none text-muted small">
+                <a href="index.php" class="text-decoration-none text-muted small">
                   <i class="fa-solid fa-arrow-left me-1"></i> Kembali ke Beranda
                 </a>
               </div>
