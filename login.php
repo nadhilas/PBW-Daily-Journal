@@ -107,7 +107,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
           <div class="card-body p-4 p-md-5">
             <div class="text-center mb-3">
               <i class="fa-solid fa-circle-user display-4 text-success"></i>
-              <h5 class="fw-bold mt-2 mb-0">Jelajah Gunung</h5>
+              <h5 class="fw-bold mt-2 mb-0">Hai, Jelajah Gunung</h5>
               <hr />
             </div>
 
